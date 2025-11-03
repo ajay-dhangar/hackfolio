@@ -1,6 +1,8 @@
 import { TypingText } from "../components/TypingText";
 import { Terminal } from "lucide-react";
 
+import imgUrl from "../assets/ajay-dhangar.png";
+
 export function HomeSection() {
   return (
     <section
@@ -32,7 +34,7 @@ export function HomeSection() {
 
               <div className="mt-6 md:mt-0 flex justify-center">
                 <img
-                  src="/src/assets/ajay-dhangar.png"
+                  src={imgUrl}
                   alt="Ajay Dhangar"
                   className="w-32 h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 rounded-lg border-1 border-green-500 object-cover shadow-[0_0_8px_rgba(0,255,0,0.3)]"
                 />
